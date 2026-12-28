@@ -1,0 +1,112 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #eeeeee;
+    color: #222222;
+    line-height: 1.5;
+    padding: 30px;
+}
+
+.resume {
+    max-width: 850px;
+    margin: auto;
+    background: #ffffff;
+    padding: 40px;
+}
+
+.header {
+    text-align: center;
+    border-bottom: 2px solid #222222;
+    padding-bottom: 18px;
+}
+
+.header h1 {
+    font-size: 28px;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+}
+
+.header h3 {
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.header p {
+    font-size: 12px;
+    margin: 4px 0;
+}
+
+section {
+    margin-top: 20px;
+}
+
+section h2 {
+    font-size: 16px;
+    text-transform: uppercase;
+    border-bottom: 1px solid #444444;
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+}
+
+section h3 {
+    font-size: 14px;
+    margin: 10px 0 5px;
+}
+
+section p,
+section li {
+    font-size: 13px;
+}
+
+section p {
+    margin-bottom: 7px;
+}
+
+section ul {
+    padding-left: 22px;
+}
+
+section li {
+    margin-bottom: 4px;
+}
+
+button {
+    display: block;
+    margin: 25px auto 0;
+    padding: 12px 25px;
+    background: #222222;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #444444;
+}
+
+@media print {
+    @page {
+        size: A4;
+        margin: 12mm;
+    }
+
+    body {
+        background: white;
+        padding: 0;
+    }
+
+    .resume {
+        max-width: 100%;
+        padding: 0;
+    }
+
+    button {
+        display: none;
+    }
+}
