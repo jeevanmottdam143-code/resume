@@ -1,0 +1,4 @@
+
+function downloadResume() {
+    window.print();
+}
