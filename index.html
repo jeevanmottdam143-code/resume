@@ -5,15 +5,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>AI/ML & MERN Stack Developer Resume</title>
+    <title>Jeevan Mottadam | AI/ML & MERN Stack Developer Resume</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <main class="resume">
+    <main class="resume" id="resume">
 
+        <!-- Header -->
         <header class="header">
             <h1>JEEVAN MOTTADAM</h1>
 
@@ -21,16 +22,17 @@
 
             <p>
                 Email: jeevanmottdam143@gmail.com |
-                Phone: +91 XXXXXXXXXX
+                Phone: +91 93811****2
             </p>
 
             <p>
-                Location: Paderu, Andhra Pradesh |
-                LinkedIn: Your LinkedIn URL |
-                GitHub: Your GitHub URL
+                Location: Narsipatnam, Andhra Pradesh |
+                LinkedIn: www.linkedin.com/in/jeevan-mottadam-29479a271 |
+                GitHub: jeevanmottdam143-code
             </p>
         </header>
 
+        <!-- Professional Summary -->
         <section>
             <h2>Professional Summary</h2>
 
@@ -45,6 +47,7 @@
             </p>
         </section>
 
+        <!-- Technical Skills -->
         <section>
             <h2>Technical Skills</h2>
 
@@ -60,7 +63,7 @@
 
             <p>
                 <strong>Database:</strong>
-                MongoDB, PostgreSQL, SQL
+                MongoDB, PostgreSQL, SQL, Supabase
             </p>
 
             <p>
@@ -70,7 +73,7 @@
 
             <p>
                 <strong>AI / ML:</strong>
-                Machine Learning Fundamentals, Data Analysis
+                Machine Learning Fundamentals
             </p>
 
             <p>
@@ -79,29 +82,35 @@
             </p>
         </section>
 
+        <!-- Projects -->
         <section>
             <h2>Projects</h2>
 
-            <h3>Paderu Agency Digital Market</h3>
+            <h3>GRAM CONNECT</h3>
 
             <p>
-                Developing a digital platform to help farmers
-                access agricultural market prices and connect
-                with buyers.
+                Developing a digital platform to help citizens
+                raise complaints about village issues and track
+                their status.
             </p>
 
             <ul>
                 <li>Developing user interfaces using React.js.</li>
                 <li>Setting up backend APIs using Node.js and Express.js.</li>
                 <li>Working with PostgreSQL for database management.</li>
-                <li>Planning role-based access for Admin, Farmer and Buyer.</li>
+                <li>Planning role-based access for Admin, Department Officers,
+                    Sarpanch and Ward Members.</li>
             </ul>
 
-            <h3>JalaRaksha Smart Water Monitoring System</h3>
+            <h3>AROGYA DRISHTI </h3>
 
             <p>
-                Contributed to the database and authentication
-                module of a smart water monitoring application.
+                A healthcare-focused digital platform designed to
+                support early detection, awareness, monitoring and
+                prevention of oral cancer and other oral diseases.
+                The project aims to help people identify potential
+                oral health problems through technology, AI-assisted
+                image analysis and health awareness tools.
             </p>
 
             <ul>
@@ -111,6 +120,7 @@
             </ul>
         </section>
 
+        <!-- Education -->
         <section>
             <h2>Education</h2>
 
@@ -121,6 +131,7 @@
             </p>
         </section>
 
+        <!-- Core Strengths -->
         <section>
             <h2>Core Strengths</h2>
 
@@ -132,12 +143,19 @@
             </ul>
         </section>
 
-        <button onclick="downloadResume()">
-            Download Resume
-        </button>
-
     </main>
 
+    <!-- Download Button (outside resume) -->
+    <div class="download-section">
+        <button onclick="downloadResume()">
+            Download Resume (PDF)
+        </button>
+    </div>
+
+    <!-- PDF Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+
+    <!-- JavaScript -->
     <script src="script.js"></script>
 
 </body>
