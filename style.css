@@ -110,3 +110,32 @@ button:hover {
         display: none;
     }
 }
+
+
+/* Project links */
+a {
+    color: #1456a0;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.project {
+    margin-bottom: 14px;
+    break-inside: avoid;
+    page-break-inside: avoid;
+}
+
+.project-links {
+    margin-top: 5px;
+}
+
+@media print {
+    a {
+        color: #222222;
+        text-decoration: underline;
+    }
+}
